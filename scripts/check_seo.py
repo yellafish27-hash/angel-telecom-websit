@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HOST = "angel-telecom.co.uk"
 PRIORITY = ["index.html", "business-mobiles.html", "bill-review.html",
             "business-mobile-contracts-guide.html", "repair-shipley.html",
-            "repair-halifax.html", "repair-sheffield.html", "repair-bolton.html"]
+            "repair-halifax.html", "repair-sheffield.html", "repair-bolton.html", "sell-your-iphone.html"]
 
 class PageParser(HTMLParser):
     def __init__(self):
@@ -93,3 +93,4 @@ if errors:
     for error in errors: print("FAIL:", error)
     sys.exit(1)
 print("PASS: local SEO checks")
+
