@@ -1,0 +1,16 @@
+/* Bill review page: keep optional details out of the initial enquiry. */
+#request-review { scroll-margin-top: 110px; text-align: left; }
+.bill-review-form label > span { font-weight: 400; font-size: .86em; }
+.bill-review-form .form-note { text-align: left; }
+.review-extras { margin: 1.2rem 0; border: 1px solid #cbdbe8; border-radius: 12px; background: #f7fbff; }
+.review-extras summary { padding: 1rem; color: #0b3158; font-weight: 700; cursor: pointer; }
+.review-extras summary span { font-size: .9em; font-weight: 400; }
+.review-extras summary:focus-visible { outline: 3px solid #0871ca; outline-offset: 3px; }
+.review-extras .form-grid { padding: 0 1rem; }
+.review-extras > .form-note { padding: 0 1rem; }
+.bill-review-form input[type="file"] { width: 100%; max-width: 100%; }
+@media (max-width: 600px) {
+  #request-review { scroll-margin-top: 90px; }
+  .bill-upload-actions > a { width: 100%; justify-content: center; }
+  .bill-review-form button[type="submit"] { width: 100%; }
+}
