@@ -17,6 +17,8 @@
     const input=form.elements.namedItem(name);
     if(input)input.value=value;
   });
+  const cashback=form.elements.namedItem('cashback_interest');
+  if(cashback&&params.get('interest')==='cashback')cashback.checked=true;
   const attachment=form.elements.namedItem('attachment');
   if(attachment){
     attachment.addEventListener('change',()=>{

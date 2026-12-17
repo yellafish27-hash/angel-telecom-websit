@@ -14,3 +14,8 @@
   .bill-upload-actions > a { width: 100%; justify-content: center; }
   .bill-review-form button[type="submit"] { width: 100%; }
 }
+
+.bill-review-form .review-cashback { display: flex; gap: .7rem; align-items: flex-start; padding: 1rem; border: 1px solid #cbdbe8; border-radius: 12px; background: #f7fbff; font-weight: 600; }
+.bill-review-form .review-cashback input { width: 1.15rem; height: 1.15rem; min-height: 0; flex: 0 0 1.15rem; margin: .15rem 0 0; padding: 0; accent-color: #0871ca; }
+.bill-review-form .review-cashback > span { font-size: 1rem; line-height: 1.5; font-weight: 600; }
+.bill-review-form .review-cashback small { font-size: .86em; font-weight: 400; }
